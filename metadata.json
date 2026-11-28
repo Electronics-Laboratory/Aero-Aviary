@@ -1,0 +1,6 @@
+{
+  "name": "AeroSanctuary",
+  "description": "An interactive, high-fidelity 3D/2D engineering planner and ecological simulator for record-breaking massive single-span aviary domes. Test mesh material variants, high-tensile tension lines, weather loads, and boids-driven flocking patterns with an integrated AI engineering companion.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
